@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>TheBox</title>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1772810831644"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1772810831644">
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1772810831644">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a data-fls-logo="" href="#" class="header__logo-link logo">
+						<img src="./assets/img/header/logo.svg" alt="Image">
+						<p class="logo__textk">
+							<span>The</span>
+							Box
+						</p>
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#" class="menu__link menu__link--active">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">About Us</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Projects</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Services</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Contact Us</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page">
+				<div data-fls-index="" class="index"></div>
+				<main class="page">
+					<section class="page__hero hero">
+						<div data-fls-hero="" class="hero">
+							<div class="hero__container">
+								<h1 class="hero__title">
+									Building things
+									<br>
+									is our mission.
+								</h1>
+								<div class="hero__body">
+									<div class="hero__content">
+										<h4 class="hero__sab-title">Feature Projects</h4>
+										<div class="hero__text">
+											<p>The National University of Architecture</p>
+										</div>
+									</div>
+									<div class="hero__buttons">
+										<button class="hero__button hero__button--prev --icon-arrow">Back</button>
+										<button class="hero__button hero__button--nex --icon-arrow">Next</button>
+									</div>
+								</div>
+							</div>
+							<div class="hero__imege-bg qbg">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/hero/bg-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/hero/bg-1200.webp" type="image/webp">
+									<img alt="Image" src="./assets/img/hero/bg.webp">
+								</picture>
+							</div>
+						</div>
+					</section>
+					<section class="page__reputation reputation">
+						<section data-fls-reputation="" class="reputation">
+							<div class="reputation__container">
+								<div data-fls-content="" class="reputation__content content">
+									<h2 class="content__title">Our Reputation</h2>
+								</div>
+								<div class="reputation__items">
+									<div class="reputation__item">
+										<img class="reputation__item-icon" src="./assets/img/reputation/01.svg" alt="Image">
+										<h3 class="reputation__item-title">Best Services</h3>
+										<div class="reputation__item-text">
+											<p>Nullam senectus porttitor in eget. Eget rutrum leo interdum.</p>
+										</div>
+									</div>
+									<div class="reputation__item">
+										<img class="reputation__item-icon" src="./assets/img/reputation/01.svg" alt="Image">
+										<h3 class="reputation__item-title">Best Teams</h3>
+										<div class="reputation__item-text">
+											<p>Cursus semper tellus volutpat aliquet lacus.</p>
+										</div>
+									</div>
+									<div class="reputation__item">
+										<img class="reputation__item-icon" src="./assets/img/reputation/02.svg" alt="Image">
+										<h3 class="reputation__item-title">Best Designs</h3>
+										<div class="reputation__item-text">
+											<p>Ultricies at ipsum nunc, tristique nam lectus.</p>
+										</div>
+									</div>
+								</div>
+								<section class="reputation__about about-reputation">
+									<div class="about-reputation__image">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/reputation/01-600.webp" type="image/webp">
+											<img alt="Image" src="./assets/img/reputation/01.webp">
+										</picture>
+									</div>
+									<div data-fls-content="" class="about-reputation__content content content__white">
+										<h2 class="content__title">About us</h2>
+										<div class="content__text">
+											<p>
+												For more than 30 years we have been delivering world-class construction and we’ve built many lasting
+						relationships along
+						the way.
+											</p>
+											<p>
+												We’ve matured into an industry leader and trusted resource for those seeking quality, innovation and
+						reliability when building in the U.S.
+											</p>
+										</div>
+									</div>
+								</section>
+							</div>
+						</section>
+					</section>
+					<section class="page__services">
+						<div data-fls-services="" class="services">
+							<div class="services__container">
+								<div data-fls-content="" class="services__content content">
+									<h2 class="content__title">Services</h2>
+								</div>
+								<div class="services__items">
+									<div class="services__item item-services">
+										<div class="item-services__icon">
+											<picture>
+												<img alt="icon" src="./assets/img/services/01.webp">
+											</picture>
+										</div>
+										<h3 class="item-services__title">Construction</h3>
+									</div>
+									<div class="services__item item-services">
+										<div class="item-services__icon">
+											<picture>
+												<img alt="icon" src="./assets/img/services/02.webp">
+											</picture>
+										</div>
+										<h3 class="item-services__title">Renovation</h3>
+									</div>
+									<div class="services__item item-services">
+										<div class="item-services__icon">
+											<picture>
+												<img alt="icon" src="./assets/img/services/03.webp">
+											</picture>
+										</div>
+										<h3 class="item-services__title">Repair Services</h3>
+									</div>
+									<div class="services__item item-services">
+										<div class="item-services__icon">
+											<picture>
+												<img alt="icon" src="./assets/img/services/04.webp">
+											</picture>
+										</div>
+										<h3 class="item-services__title">Repair Services</h3>
+									</div>
+									<div class="services__item item-services">
+										<div class="item-services__icon">
+											<picture>
+												<img alt="icon" src="./assets/img/services/05.webp">
+											</picture>
+										</div>
+										<h3 class="item-services__title">Architecture</h3>
+									</div>
+									<div class="services__item item-services">
+										<div class="item-services__icon">
+											<picture>
+												<img alt="icon" src="./assets/img/services/06.webp">
+											</picture>
+										</div>
+										<h3 class="item-services__title">Electric</h3>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="page__experince">
+						<div data-fls-experince="" class="experince">
+							<div class="experince__container">
+								<div class="experince__column">
+									<div class="experince__row">
+										<div class="experince__icons">
+											<picture>
+												<img alt="Image" src="./assets/img/experience/01.webp">
+											</picture>
+										</div>
+										<div class="experince__body">
+											<h3 class="experince__number">84</h3>
+											<div class="experince__text">
+												<p>Happy Clients</p>
+											</div>
+										</div>
+									</div>
+									<div class="experince__row">
+										<div class="experince__icons">
+											<picture>
+												<img alt="Image" src="./assets/img/experience/02.webp">
+											</picture>
+										</div>
+										<div class="experince__body">
+											<h3 class="experince__number">123</h3>
+											<div class="experince__text">
+												<p>Projects Completed</p>
+											</div>
+										</div>
+									</div>
+									<div class="experince__row">
+										<div class="experince__icons">
+											<picture>
+												<img alt="Image" src="./assets/img/experience/03.webp">
+											</picture>
+										</div>
+										<div class="experince__body">
+											<h3 class="experince__number">37</h3>
+											<div class="experince__text">
+												<p>Awards Win</p>
+											</div>
+										</div>
+									</div>
+									<div class="experince__row">
+										<div class="experince__body">
+											<h3 class="experince__number">30</h3>
+											<div class="experince__text">
+												<p>Years in Business</p>
+											</div>
+										</div>
+										<div class="experince__icons">
+											<picture>
+												<img alt="Image" src="./assets/img/experience/04.webp">
+											</picture>
+										</div>
+									</div>
+								</div>
+								<div data-fls-content="" class="experince__content content">
+									<h2 class="content__title content__title--primary">30 Years Experience</h2>
+									<div class="content__text">
+										<p>
+											Our company has been the leading provided construction services to clients throughout the USA since 1988.
+										</p>
+									</div>
+									<a href="#" class="content__button">Contact Us</a>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="page__consultations">
+						<div data-fls-consultation="" class="consultation">
+							<div class="consultation__container">
+								<div class="consultation__body">
+									<div data-fls-content="" class="consultation__content content">
+										<h2 class="content__title content__title">Free consultation with exceptional quality</h2>
+									</div>
+									<p class="consultation__phone">
+										Just one call away:
+										<a href="tel:+8411022703" class="consultation__phone-link">+84 1102 2703</a>
+									</p>
+								</div>
+								<a href="#" class="consultation__button">Get your consultation</a>
+							</div>
+							<div class="consultation__image-ibg">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/consultation/bg-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/consultation/bg-1200.webp" type="image/webp">
+									<img alt="" src="./assets/img/consultation/bg.webp">
+								</picture>
+							</div>
+						</div>
+					</section>
+					<section class="page__project">
+						<div data-fls-project="" class="project">
+							<div class="project__container">
+								<div class="project__content">
+									<div data-fls-content="" class="project__content content">
+										<h2 class="content__title">Projects</h2>
+									</div>
+									<nav class="project__nav">
+										<ul class="project__list">
+											<li class="project__item">
+												<a href="#" class="project__link">All</a>
+											</li>
+											<li class="project__item">
+												<a href="#" class="project__link">Commercial</a>
+											</li>
+											<li class="project__item">
+												<a href="#" class="project__link">Residential</a>
+											</li>
+											<li class="project__item">
+												<a href="#" class="project__link">Other</a>
+											</li>
+										</ul>
+									</nav>
+								</div>
+								<!-- Оболонка слайдера -->
+								<div data-fls-slider="" class="project__slider swiper">
+									<!-- Частина слайдера, що рухається -->
+									<div class="project__wrapper swiper-wrapper">
+										<!-- Слайд -->
+										<div class="project__slide swiper-slide">
+											<a href="#" class="project__item-link">
+												<picture>
+													<img alt="Project 1" class="project__image" src="./assets/img/project/01.webp">
+												</picture>
+												<div class="project__info">
+													<h3 class="project__name">Wildstone Infra Hotel</h3>
+													<div class="project__category">
+														<p>2715 Ash Dr. San Jose, South Dakota</p>
+													</div>
+												</div>
+											</a>
+										</div>
+										<!-- Слайд -->
+										<div class="project__slide swiper-slide">
+											<a href="#" class="project__item-link">
+												<picture>
+													<img alt="Project 2" class="project__image" src="./assets/img/project/02.webp">
+												</picture>
+												<div class="project__info">
+													<h3 class="project__name">Wish Stone Building</h3>
+													<div class="project__category">
+														<p>2972 Westheimer Rd. Santa Ana, Illinois</p>
+													</div>
+												</div>
+											</a>
+										</div>
+										<!-- Слайд -->
+										<div class="project__slide swiper-slide">
+											<a href="#" class="project__item-link">
+												<picture>
+													<img alt="Project 1" class="project__image" src="./assets/img/project/03.webp">
+												</picture>
+												<div class="project__info">
+													<h3 class="project__name">Mr. Parkinston’s House</h3>
+													<div class="project__category">
+														<p>3517 W. Gray St. Utica, Pennsylvania</p>
+													</div>
+												</div>
+											</a>
+										</div>
+										<!-- Слайд -->
+										<div class="project__slide swiper-slide">
+											<a href="#" class="project__item-link">
+												<picture>
+													<img alt="Project 1" class="project__image" src="./assets/img/project/04.webp">
+												</picture>
+												<div class="project__info">
+													<h3 class="project__name">Oregano Height</h3>
+													<div class="project__category">
+														<p>2464 Royal Ln. Mesa, New Jersey</p>
+													</div>
+												</div>
+											</a>
+										</div>
+										<!-- Слайд -->
+										<div class="project__slide swiper-slide">
+											<a href="#" class="project__item-link">
+												<picture>
+													<img alt="Project 1" class="project__image" src="./assets/img/project/01.webp">
+												</picture>
+												<div class="project__info">
+													<h3 class="project__name">Wildstone Infra Hotel</h3>
+													<div class="project__category">
+														<p>2715 Ash Dr. San Jose, South Dakota</p>
+													</div>
+												</div>
+											</a>
+										</div>
+										<!-- Слайд -->
+										<div class="project__slide swiper-slide">
+											<a href="#" class="project__item-link">
+												<picture>
+													<img alt="Project 2" class="project__image" src="./assets/img/project/02.webp">
+												</picture>
+												<div class="project__info">
+													<h3 class="project__name">Wish Stone Building</h3>
+													<div class="project__category">
+														<p>2972 Westheimer Rd. Santa Ana, Illinois</p>
+													</div>
+												</div>
+											</a>
+										</div>
+										<!-- Слайд -->
+										<div class="project__slide swiper-slide">
+											<a href="#" class="project__item-link">
+												<picture>
+													<img alt="Project 1" class="project__image" src="./assets/img/project/03.webp">
+												</picture>
+												<div class="project__info">
+													<h3 class="project__name">Mr. Parkinston’s House</h3>
+													<div class="project__category">
+														<p>3517 W. Gray St. Utica, Pennsylvania</p>
+													</div>
+												</div>
+											</a>
+										</div>
+										<!-- Слайд -->
+										<div class="project__slide swiper-slide">
+											<a href="#" class="project__item-link">
+												<picture>
+													<img alt="Project 1" class="project__image" src="./assets/img/project/04.webp">
+												</picture>
+												<div class="project__info">
+													<h3 class="project__name">Wildstone Infra Hotel</h3>
+													<div class="project__category">
+														<p>2715 Ash Dr. San Jose, South Dakota</p>
+													</div>
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="project__buttons">
+										<!-- Якщо потрібна навігація (ліворуч/праворуч) -->
+										<button type="button" class="project__button--prev --icon-arrow">Back</button>
+										<!-- Якщо потрібна пагінація -->
+										<div class="project__pagination"></div>
+										<!-- Якщо потрібна навігація (ліворуч/праворуч) -->
+										<button type="button" class="project__button--next --icon-arrow">Next</button>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="page__form">
+						<div class="form">
+							<div class="form__container">
+								<div data-fls-content="" class="form__content content">
+									<h2 class="content__title">What can us do for you?</h2>
+									<div class="content__text">
+										<p>
+											We are ready to work on a project of any complexity, whether it’s commercial or residential.
+										</p>
+									</div>
+								</div>
+								<form data-fls-form="ajax" data-fls-form-popup="popup" method="POST" action="php/sendmail" class="form__form">
+									<div class="form__body">
+										<div class="form__input-body">
+											<input required type="text" name="form[]" class="form__input">
+											<div class="form__placeholder">
+												Your Names
+												<span>*</span>
+											</div>
+										</div>
+										<div class="form__input-body">
+											<input required type="email" name="form[]" class="form__input">
+											<div class="form__placeholder">
+												Email
+												<span>*</span>
+											</div>
+										</div>
+										<div class="form__input-body">
+											<input required type="text" name="form[]" class="form__input">
+											<div class="form__placeholder">
+												Reason for Contacting
+												<span>*</span>
+												<svg width="17" height="17" viewbox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M8.33333 0C3.73333 0 0 3.73333 0 8.33333C0 12.9333 3.73333 16.6667 8.33333 16.6667C12.9333 16.6667 16.6667 12.9333 16.6667 8.33333C16.6667 3.73333 12.9333 0 8.33333 0ZM8.04167 10.5417L5.71667 8.21667C5.45 7.95 5.63333 7.5 6.00833 7.5H10.6667C11.0417 7.5 11.225 7.95 10.9583 8.20833L8.63333 10.5333C8.46667 10.7 8.2 10.7 8.04167 10.5417Z" fill="#2947A9"></path>
+												</svg>
+											</div>
+										</div>
+										<div class="form__input-body">
+											<input required type="tel" name="form[]" class="form__input">
+											<div class="form__placeholder">Phone</div>
+										</div>
+									</div>
+									<textarea autocomplete="off" name="message" class="form__area" placeholder="Message"></textarea>
+									<p class="form__text">
+										<span>*</span>
+										indicates a required field
+									</p>
+									<button type="submit" class="form__button">Send</button>
+								</form>
+							</div>
+						</div>
+					</section>
+				</main>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__body">
+						<div class="footer__heder">
+							<ul class="footer__list">
+								<li class="footer__item">
+									<h4 class="footer__sab-title">
+										Address:
+										<a href="#" class="footer__link">6391 Elgin St. Celina, Delaware 10299</a>
+									</h4>
+								</li>
+								<li class="footer__item">
+									<h4 class="footer__sab-title">
+										Phone:
+										<a href="tel:+84123456789" class="footer__link">+84 123 456 789</a>
+									</h4>
+								</li>
+								<li class="footer__item">
+									<h4 class="footer__sab-title">
+										Email:
+										<a href="email" class="footer__link">hello@thebox.com</a>
+									</h4>
+								</li>
+							</ul>
+							<div class="footer__logo">
+								<a data-fls-logo="" href="#" class="header__logo-link logo">
+									<img src="./assets/img/header/logo.svg" alt="Image">
+									<p class="logo__textk">
+										<span>The</span>
+										Box
+									</p>
+								</a>
+							</div>
+						</div>
+						<div class="footer__content">
+							<div class="footer__forma">
+								<h3 class="footer__title">Newsletter:</h3>
+								<div class="footer__blok">
+									<input type="email" name="form[email]" class="footer__input" placeholder="Your email here">
+									<button type="submit" class="footer__button">Subscribe</button>
+								</div>
+							</div>
+							<div class="footer__social">
+								<div data-fls-social="" class="social">
+									<h3 class="social__title">Social:</h3>
+									<ul class="social__list">
+										<li class="social__item">
+											<a href="#" class="social__link">
+												<img src="./assets/img/social/facebook.svg" alt="facebook" class="social__icon">
+											</a>
+										</li>
+										<li class="social__item">
+											<a href="#" class="social__link">
+												<img src="./assets/img/social/linkedin.svg" alt="linkedin" class="social__icon">
+											</a>
+										</li>
+										<li class="social__item">
+											<a href="#" class="social__link">
+												<img src="./assets/img/social/twitter.svg" alt="twitter" class="social__icon">
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__company">
+					<div class="footer__container">TheBox Company © 2022. All Rights Reserved</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
